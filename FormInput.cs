@@ -73,9 +73,9 @@ namespace tugas9InventarisApp
         private void btnSimpan_Click(object sender, EventArgs e)
         {
             // Pastikan semua ComboBox sudah dipilih, jika tidak maka return (berhenti di sini)
-            if (string.IsNullOrEmpty(cmbLantai.Text) || string.IsNullOrEmpty(cmbKategori.Text) || string.IsNullOrEmpty(cmbKondisi.Text))
+            if (string.IsNullOrEmpty(cmbLantai.Text) || string.IsNullOrEmpty(cmbKategori.Text) || string.IsNullOrEmpty(cmbKondisi.Text) || string.IsNullOrEmpty(txtId.Text) || string.IsNullOrEmpty(txtNama.Text))
             {
-                MessageBox.Show("Harap pilih Lantai, Kategori, dan Kondisi terlebih dahulu!");
+                MessageBox.Show("Harap isi ID Barang, Nama Barang, Lantai, Kategori, dan Kondisi terlebih dahulu!");
                 return;
             }
 
